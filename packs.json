@@ -1,389 +1,394 @@
 {
- "format": 1,
- "packs": {
-  "names": {
-   "enabled": true,
-   "version": "2026-11-30.1",
-   "url": "names/names.json",
-   "size": 5186180,
-   "clubs": 1962,
-   "players": 48791,
-   "coaches": 1837
-  },
-  "names_retro": {
-   "enabled": true,
-   "version": "2026-11-29.1",
-   "url": "names/retro.zip",
-   "size": 9837207,
-   "seasons": 28,
-   "first": 1998,
-   "last": 2025
-  },
-  "emblems": {
-   "enabled": true,
-   "version": "2026-11-25.1",
-   "count": 2333,
-   "size": 115295370,
-   "parts": [
-    {
-     "url": "emblems/00.zip",
-     "size": 1100816,
-     "count": 20
-    },
-    {
-     "url": "emblems/01.zip",
-     "size": 1284268,
-     "count": 24
-    },
-    {
-     "url": "emblems/02.zip",
-     "size": 993358,
-     "count": 20
-    },
-    {
-     "url": "emblems/03.zip",
-     "size": 754031,
-     "count": 20
-    },
-    {
-     "url": "emblems/04.zip",
-     "size": 714628,
-     "count": 18
-    },
-    {
-     "url": "emblems/05.zip",
-     "size": 896731,
-     "count": 18
-    },
-    {
-     "url": "emblems/06.zip",
-     "size": 1022364,
-     "count": 18
-    },
-    {
-     "url": "emblems/07.zip",
-     "size": 805377,
-     "count": 18
-    },
-    {
-     "url": "emblems/08.zip",
-     "size": 959951,
-     "count": 18
-    },
-    {
-     "url": "emblems/09.zip",
-     "size": 715824,
-     "count": 16
-    },
-    {
-     "url": "emblems/10.zip",
-     "size": 905262,
-     "count": 18
-    },
-    {
-     "url": "emblems/11.zip",
-     "size": 852260,
-     "count": 12
-    },
-    {
-     "url": "emblems/12.zip",
-     "size": 741973,
-     "count": 14
-    },
-    {
-     "url": "emblems/13.zip",
-     "size": 565340,
-     "count": 12
-    },
-    {
-     "url": "emblems/14.zip",
-     "size": 704228,
-     "count": 12
-    },
-    {
-     "url": "emblems/15.zip",
-     "size": 595247,
-     "count": 10
-    },
-    {
-     "url": "emblems/16.zip",
-     "size": 1070883,
-     "count": 18
-    },
-    {
-     "url": "emblems/17.zip",
-     "size": 915147,
-     "count": 16
-    },
-    {
-     "url": "emblems/18.zip",
-     "size": 966204,
-     "count": 20
-    },
-    {
-     "url": "emblems/19.zip",
-     "size": 1079088,
-     "count": 30
-    },
-    {
-     "url": "emblems/20.zip",
-     "size": 801148,
-     "count": 16
-    },
-    {
-     "url": "emblems/21.zip",
-     "size": 562676,
-     "count": 12
-    },
-    {
-     "url": "emblems/22.zip",
-     "size": 854822,
-     "count": 16
-    },
-    {
-     "url": "emblems/23.zip",
-     "size": 858092,
-     "count": 16
-    },
-    {
-     "url": "emblems/24.zip",
-     "size": 1458097,
-     "count": 30
-    },
-    {
-     "url": "emblems/25.zip",
-     "size": 866739,
-     "count": 18
-    },
-    {
-     "url": "emblems/26.zip",
-     "size": 1139427,
-     "count": 20
-    },
-    {
-     "url": "emblems/27.zip",
-     "size": 637745,
-     "count": 12
-    },
-    {
-     "url": "emblems/28.zip",
-     "size": 755875,
-     "count": 18
-    },
-    {
-     "url": "emblems/29.zip",
-     "size": 587721,
-     "count": 12
-    },
-    {
-     "url": "emblems/30.zip",
-     "size": 995782,
-     "count": 22
-    },
-    {
-     "url": "emblems/31.zip",
-     "size": 935419,
-     "count": 20
-    },
-    {
-     "url": "emblems/32.zip",
-     "size": 895560,
-     "count": 18
-    },
-    {
-     "url": "emblems/33.zip",
-     "size": 795992,
-     "count": 18
-    },
-    {
-     "url": "emblems/34.zip",
-     "size": 760122,
-     "count": 14
-    },
-    {
-     "url": "emblems/35.zip",
-     "size": 1096226,
-     "count": 16
-    },
-    {
-     "url": "emblems/36.zip",
-     "size": 740360,
-     "count": 12
-    },
-    {
-     "url": "emblems/37.zip",
-     "size": 902914,
-     "count": 20
-    },
-    {
-     "url": "emblems/38.zip",
-     "size": 613015,
-     "count": 16
-    },
-    {
-     "url": "emblems/39.zip",
-     "size": 625949,
-     "count": 16
-    },
-    {
-     "url": "emblems/40.zip",
-     "size": 763483,
-     "count": 16
-    },
-    {
-     "url": "emblems/41.zip",
-     "size": 964608,
-     "count": 16
-    },
-    {
-     "url": "emblems/42.zip",
-     "size": 656020,
-     "count": 12
-    },
-    {
-     "url": "emblems/43.zip",
-     "size": 945037,
-     "count": 13
-    },
-    {
-     "url": "emblems/hist.zip",
-     "size": 2775224,
-     "count": 58
-    },
-    {
-     "url": "emblems/old1.zip",
-     "size": 7540760,
-     "count": 155
-    },
-    {
-     "url": "emblems/old2.zip",
-     "size": 8141405,
-     "count": 175
-    },
-    {
-     "url": "emblems/old3.zip",
-     "size": 5254330,
-     "count": 110
-    },
-    {
-     "url": "emblems/pol.zip",
-     "size": 493774,
-     "count": 9
-    },
-    {
-     "url": "emblems/lower.zip",
-     "size": 2143464,
-     "count": 41
-    },
-    {
-     "url": "emblems/lower2.zip",
-     "size": 1133557,
-     "count": 26
-    },
-    {
-     "url": "emblems/eu5.zip",
-     "size": 5147901,
-     "count": 103
-    },
-    {
-     "url": "emblems/eu5b.zip",
-     "size": 4579784,
-     "count": 95
-    },
-    {
-     "url": "emblems/sa4.zip",
-     "size": 2795981,
-     "count": 70
-    },
-    {
-     "url": "emblems/as4.zip",
-     "size": 3891941,
-     "count": 68
-    },
-    {
-     "url": "emblems/na5.zip",
-     "size": 1848031,
-     "count": 41
-    },
-    {
-     "url": "emblems/af5.zip",
-     "size": 4935282,
-     "count": 93
-    },
-    {
-     "url": "emblems/sa2.zip",
-     "size": 855137,
-     "count": 29
-    },
-    {
-     "url": "emblems/sea4.zip",
-     "size": 3888435,
-     "count": 72
-    },
-    {
-     "url": "emblems/lower3.zip",
-     "size": 1435125,
-     "count": 30
-    },
-    {
-     "url": "emblems/eu5c.zip",
-     "size": 4466142,
-     "count": 89
-    },
-    {
-     "url": "emblems/eu6.zip",
-     "size": 3021788,
-     "count": 66
-    },
-    {
-     "url": "emblems/lower4.zip",
-     "size": 3520140,
-     "count": 67
-    },
-    {
-     "url": "emblems/lower5.zip",
-     "size": 1996099,
-     "count": 32
-    },
-    {
-     "url": "emblems/lower6.zip",
-     "size": 876160,
-     "count": 16
-    },
-    {
-     "url": "emblems/lower7.zip",
-     "size": 3643939,
-     "count": 77
-    },
-    {
-     "url": "emblems/fix1.zip",
-     "size": 1615431,
-     "count": 32
-    },
-    {
-     "url": "emblems/tur3.zip",
-     "size": 1439731,
-     "count": 28
+  "format": 1,
+  "packs": {
+    "names": {
+      "enabled": true,
+      "version": "2026-11-30.1",
+      "url": "names/names.json",
+      "size": 5186180,
+      "clubs": 1962,
+      "players": 48791,
+      "coaches": 1837
+    },
+    "names_retro": {
+      "enabled": true,
+      "version": "2026-11-29.1",
+      "url": "names/retro.zip",
+      "size": 9837207,
+      "seasons": 28,
+      "first": 1998,
+      "last": 2025
+    },
+    "emblems": {
+      "enabled": true,
+      "version": "2026-11-25.1",
+      "count": 2333,
+      "size": 115295370,
+      "parts": [
+        {
+          "url": "emblems/00.zip",
+          "size": 1100816,
+          "count": 20
+        },
+        {
+          "url": "emblems/01.zip",
+          "size": 1284268,
+          "count": 24
+        },
+        {
+          "url": "emblems/02.zip",
+          "size": 993358,
+          "count": 20
+        },
+        {
+          "url": "emblems/03.zip",
+          "size": 754031,
+          "count": 20
+        },
+        {
+          "url": "emblems/04.zip",
+          "size": 714628,
+          "count": 18
+        },
+        {
+          "url": "emblems/05.zip",
+          "size": 896731,
+          "count": 18
+        },
+        {
+          "url": "emblems/06.zip",
+          "size": 1022364,
+          "count": 18
+        },
+        {
+          "url": "emblems/07.zip",
+          "size": 805377,
+          "count": 18
+        },
+        {
+          "url": "emblems/08.zip",
+          "size": 959951,
+          "count": 18
+        },
+        {
+          "url": "emblems/09.zip",
+          "size": 715824,
+          "count": 16
+        },
+        {
+          "url": "emblems/10.zip",
+          "size": 905262,
+          "count": 18
+        },
+        {
+          "url": "emblems/11.zip",
+          "size": 852260,
+          "count": 12
+        },
+        {
+          "url": "emblems/12.zip",
+          "size": 741973,
+          "count": 14
+        },
+        {
+          "url": "emblems/13.zip",
+          "size": 565340,
+          "count": 12
+        },
+        {
+          "url": "emblems/14.zip",
+          "size": 704228,
+          "count": 12
+        },
+        {
+          "url": "emblems/15.zip",
+          "size": 595247,
+          "count": 10
+        },
+        {
+          "url": "emblems/16.zip",
+          "size": 1070883,
+          "count": 18
+        },
+        {
+          "url": "emblems/17.zip",
+          "size": 915147,
+          "count": 16
+        },
+        {
+          "url": "emblems/18.zip",
+          "size": 966204,
+          "count": 20
+        },
+        {
+          "url": "emblems/19.zip",
+          "size": 1079088,
+          "count": 30
+        },
+        {
+          "url": "emblems/20.zip",
+          "size": 801148,
+          "count": 16
+        },
+        {
+          "url": "emblems/21.zip",
+          "size": 562676,
+          "count": 12
+        },
+        {
+          "url": "emblems/22.zip",
+          "size": 854822,
+          "count": 16
+        },
+        {
+          "url": "emblems/23.zip",
+          "size": 858092,
+          "count": 16
+        },
+        {
+          "url": "emblems/24.zip",
+          "size": 1458097,
+          "count": 30
+        },
+        {
+          "url": "emblems/25.zip",
+          "size": 866739,
+          "count": 18
+        },
+        {
+          "url": "emblems/26.zip",
+          "size": 1139427,
+          "count": 20
+        },
+        {
+          "url": "emblems/27.zip",
+          "size": 637745,
+          "count": 12
+        },
+        {
+          "url": "emblems/28.zip",
+          "size": 755875,
+          "count": 18
+        },
+        {
+          "url": "emblems/29.zip",
+          "size": 587721,
+          "count": 12
+        },
+        {
+          "url": "emblems/30.zip",
+          "size": 995782,
+          "count": 22
+        },
+        {
+          "url": "emblems/31.zip",
+          "size": 935419,
+          "count": 20
+        },
+        {
+          "url": "emblems/32.zip",
+          "size": 895560,
+          "count": 18
+        },
+        {
+          "url": "emblems/33.zip",
+          "size": 795992,
+          "count": 18
+        },
+        {
+          "url": "emblems/34.zip",
+          "size": 760122,
+          "count": 14
+        },
+        {
+          "url": "emblems/35.zip",
+          "size": 1096226,
+          "count": 16
+        },
+        {
+          "url": "emblems/36.zip",
+          "size": 740360,
+          "count": 12
+        },
+        {
+          "url": "emblems/37.zip",
+          "size": 902914,
+          "count": 20
+        },
+        {
+          "url": "emblems/38.zip",
+          "size": 613015,
+          "count": 16
+        },
+        {
+          "url": "emblems/39.zip",
+          "size": 625949,
+          "count": 16
+        },
+        {
+          "url": "emblems/40.zip",
+          "size": 763483,
+          "count": 16
+        },
+        {
+          "url": "emblems/41.zip",
+          "size": 964608,
+          "count": 16
+        },
+        {
+          "url": "emblems/42.zip",
+          "size": 656020,
+          "count": 12
+        },
+        {
+          "url": "emblems/43.zip",
+          "size": 945037,
+          "count": 13
+        },
+        {
+          "url": "emblems/hist.zip",
+          "size": 2775224,
+          "count": 58
+        },
+        {
+          "url": "emblems/old1.zip",
+          "size": 7540760,
+          "count": 155
+        },
+        {
+          "url": "emblems/old2.zip",
+          "size": 8141405,
+          "count": 175
+        },
+        {
+          "url": "emblems/old3.zip",
+          "size": 5254330,
+          "count": 110
+        },
+        {
+          "url": "emblems/pol.zip",
+          "size": 493774,
+          "count": 9
+        },
+        {
+          "url": "emblems/lower.zip",
+          "size": 2143464,
+          "count": 41
+        },
+        {
+          "url": "emblems/lower2.zip",
+          "size": 1133557,
+          "count": 26
+        },
+        {
+          "url": "emblems/eu5.zip",
+          "size": 5147901,
+          "count": 103
+        },
+        {
+          "url": "emblems/eu5b.zip",
+          "size": 4579784,
+          "count": 95
+        },
+        {
+          "url": "emblems/sa4.zip",
+          "size": 2795981,
+          "count": 70
+        },
+        {
+          "url": "emblems/as4.zip",
+          "size": 3891941,
+          "count": 68
+        },
+        {
+          "url": "emblems/na5.zip",
+          "size": 1848031,
+          "count": 41
+        },
+        {
+          "url": "emblems/af5.zip",
+          "size": 4935282,
+          "count": 93
+        },
+        {
+          "url": "emblems/sa2.zip",
+          "size": 855137,
+          "count": 29
+        },
+        {
+          "url": "emblems/sea4.zip",
+          "size": 3888435,
+          "count": 72
+        },
+        {
+          "url": "emblems/lower3.zip",
+          "size": 1435125,
+          "count": 30
+        },
+        {
+          "url": "emblems/eu5c.zip",
+          "size": 4466142,
+          "count": 89
+        },
+        {
+          "url": "emblems/eu6.zip",
+          "size": 3021788,
+          "count": 66
+        },
+        {
+          "url": "emblems/lower4.zip",
+          "size": 3520140,
+          "count": 67
+        },
+        {
+          "url": "emblems/lower5.zip",
+          "size": 1996099,
+          "count": 32
+        },
+        {
+          "url": "emblems/lower6.zip",
+          "size": 876160,
+          "count": 16
+        },
+        {
+          "url": "emblems/lower7.zip",
+          "size": 3643939,
+          "count": 77
+        },
+        {
+          "url": "emblems/fix1.zip",
+          "size": 1615431,
+          "count": 32
+        },
+        {
+          "url": "emblems/tur3.zip",
+          "size": 1439731,
+          "count": 28
+        }
+      ]
+    },
+    "portraits": {
+      "enabled": true,
+      "version": "2026-12-01.1",
+      "count": 462,
+      "size": 5626651,
+      "parts": [
+        {
+          "url": "portraits/portraits-1.zip",
+          "size": 3712213,
+          "count": 330
+        },
+        {
+          "url": "portraits/portraits-2.zip",
+          "size": 1435297,
+          "count": 132
+        },
+        {
+          "url": "portraits/portraits-masks.zip",
+          "size": 479141,
+          "count": 0
+        }
+      ]
     }
-   ]
-  },
-  "portraits": {
-   "enabled": true,
-   "version": "2026-11-30.2",
-   "count": 462,
-   "size": 5147510,
-   "parts": [
-    {
-     "url": "portraits/portraits-1.zip",
-     "size": 3712213,
-     "count": 330
-    },
-    {
-     "url": "portraits/portraits-2.zip",
-     "size": 1435297,
-     "count": 132
-    }
-   ]
   }
- }
 }
