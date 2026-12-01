@@ -369,9 +369,9 @@
   },
   "portraits": {
    "enabled": true,
-   "version": "2026-12-01.1",
+   "version": "2026-12-01.2",
    "count": 462,
-   "size": 5626651,
+   "size": 7677687,
    "parts": [
     {
      "url": "portraits/portraits-1.zip",
@@ -385,7 +385,7 @@
     },
     {
      "url": "portraits/portraits-masks.zip",
-     "size": 479141,
+     "size": 2530177,
      "count": 0
     }
    ]
