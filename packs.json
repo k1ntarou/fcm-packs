@@ -21,9 +21,9 @@
   },
   "emblems": {
    "enabled": true,
-   "version": "2026-11-25.1",
-   "count": 2333,
-   "size": 115295370,
+   "version": "2026-12-01.1",
+   "count": 2343,
+   "size": 116018481,
    "parts": [
     {
      "url": "emblems/00.zip",
@@ -364,6 +364,11 @@
      "url": "emblems/tur3.zip",
      "size": 1439731,
      "count": 28
+    },
+    {
+     "url": "emblems/idn2.zip",
+     "size": 723111,
+     "count": 11
     }
    ]
   },
