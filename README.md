@@ -11,3 +11,13 @@ The game downloads these files from the in-game Editor; nothing here is bundled 
 - `portraits/portraits-N.zip` holds portraits for all players (game 5.11+): AI-generated faces of fictional people, not real players. Each file is `<type>_<age>_<NNNN>.jpg` (256×256): type is `white`, `brown`, `black` or `asian`, age is `y` (up to 23), `m` (24–31) or `o` (32+). The game picks a portrait by a player's look, age and seed. Since part 2 (game 5.13+) there are also `staff_…` (club staff in polo shirts) and `suit_…` (journalists and coaches in suits) portraits named `<kind>_<type>_m_<NNNN>.jpg`; `staffw`/`suitw` are women. Older game versions skip these files.
 
 Player names and club emblems belong to their owners. If you own content here and want it removed, open an issue and it will be taken down.
+
+## version.json — «Вышла новая версия»
+
+С версии 5.71.0 игра при запуске читает `version.json`. Если `latest` новее версии игрока, в главном меню появляется карточка «Вышла версия … — Обновить ›», которая открывает страницу игры в Google Play.
+
+- `latest` — версия, которая уже доступна в Google Play. Меняйте после того, как выпуск стал виден в Play, иначе игрок нажмёт «Обновить» и не найдёт обновления.
+- `notes` — одна короткая строка о главном в новой версии на каждом языке. Если языка нет, показывается `en`.
+- `min_version` — обязательное обновление: у кого версия ниже этой, появляется окно без кнопки «Закрыть», только «Обновить в Google Play». Используйте только для серьёзных ошибок, например вылетов. Пусто — обязательного обновления нет.
+
+Игра видит изменения в течение 10 минут после слияния.
