@@ -1,18 +1,18 @@
 {
   "format": 1,
-  "latest": "5.71.0",
+  "latest": "5.73.0",
   "min_version": "",
   "notes": {
-    "ru": "Игра сама сообщает о новой версии в Google Play",
-    "uk": "Гра сама повідомляє про нову версію в Google Play",
-    "en": "The game now tells you when a new version is on Google Play",
-    "es": "El juego avisa cuando hay una versión nueva en Google Play",
-    "pt": "O jogo avisa quando há uma versão nova no Google Play",
-    "de": "Das Spiel meldet jetzt neue Versionen bei Google Play",
-    "fr": "Le jeu signale désormais les nouvelles versions sur Google Play",
-    "it": "Il gioco avvisa quando c'è una nuova versione su Google Play",
-    "tr": "Oyun artık Google Play'deki yeni sürümü haber veriyor",
-    "pl": "Gra sama informuje o nowej wersji w Google Play",
-    "id": "Game kini memberi tahu saat ada versi baru di Google Play"
+    "ru": "Стили игры игроков, «Моменты» на x1, игра легче на слабых телефонах, исправлены вылеты",
+    "uk": "Стилі гри гравців, «Моменти» на x1, гра легша на слабких телефонах, виправлено вильоти",
+    "en": "Player playing styles, Highlights at x1, lighter on weaker phones, crash fixes",
+    "es": "Estilos de juego, Jugadas a x1, más ligero en móviles modestos, cierres corregidos",
+    "pt": "Estilos de jogo, Lances em x1, mais leve em celulares fracos, fechamentos corrigidos",
+    "de": "Spielstile, Szenen in x1, leichter auf schwächeren Handys, Abstürze behoben",
+    "fr": "Styles de jeu, Temps forts en x1, plus léger sur téléphones modestes, plantages corrigés",
+    "it": "Stili di gioco, Azioni a x1, più leggero sui telefoni meno potenti, crash risolti",
+    "tr": "Oyun stilleri, x1'de Pozisyonlar, zayıf telefonlarda daha hafif, kapanmalar düzeltildi",
+    "pl": "Style gry, Akcje w x1, lżej na słabszych telefonach, naprawione wyłączanie się gry",
+    "id": "Gaya bermain, Momen di x1, lebih ringan di ponsel lemah, perbaikan game tertutup"
   }
 }
