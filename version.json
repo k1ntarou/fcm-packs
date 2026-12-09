@@ -1,18 +1,18 @@
 {
   "format": 1,
-  "latest": "5.73.0",
+  "latest": "5.79.0",
   "min_version": "",
   "notes": {
-    "ru": "Стили игры игроков, «Моменты» на x1, игра легче на слабых телефонах, исправлены вылеты",
-    "uk": "Стилі гри гравців, «Моменти» на x1, гра легша на слабких телефонах, виправлено вильоти",
-    "en": "Player playing styles, Highlights at x1, lighter on weaker phones, crash fixes",
-    "es": "Estilos de juego, Jugadas a x1, más ligero en móviles modestos, cierres corregidos",
-    "pt": "Estilos de jogo, Lances em x1, mais leve em celulares fracos, fechamentos corrigidos",
-    "de": "Spielstile, Szenen in x1, leichter auf schwächeren Handys, Abstürze behoben",
-    "fr": "Styles de jeu, Temps forts en x1, plus léger sur téléphones modestes, plantages corrigés",
-    "it": "Stili di gioco, Azioni a x1, più leggero sui telefoni meno potenti, crash risolti",
-    "tr": "Oyun stilleri, x1'de Pozisyonlar, zayıf telefonlarda daha hafif, kapanmalar düzeltildi",
-    "pl": "Style gry, Akcje w x1, lżej na słabszych telefonach, naprawione wyłączanie się gry",
-    "id": "Gaya bermain, Momen di x1, lebih ringan di ponsel lemah, perbaikan game tertutup"
+    "ru": "Гранды не скатываются вниз, поиск на трансферном рынке, рейтинг тренеров, быстрый запуск",
+    "uk": "Гранди не скочуються вниз, пошук на трансферному ринку, рейтинг тренерів, швидкий запуск",
+    "en": "Giants stay on top, transfer market search, manager ranking, faster launch",
+    "es": "Los grandes ya no se hunden, buscador de fichajes, ranking de entrenadores, inicio más rápido",
+    "pt": "Os grandes não afundam, busca no mercado, ranking de treinadores, abertura mais rápida",
+    "de": "Spitzenklubs bleiben oben, Transfermarkt-Suche, Trainer-Rangliste, schnellerer Start",
+    "fr": "Les grands restent en haut, recherche au mercato, classement des entraîneurs, lancement plus rapide",
+    "it": "Le big restano in alto, ricerca nel mercato, classifica allenatori, avvio più rapido",
+    "tr": "Devler zirvede kalıyor, transfer pazarında arama, teknik direktör sıralaması, daha hızlı açılış",
+    "pl": "Giganci zostają na górze, wyszukiwarka transferów, ranking trenerów, szybszy start",
+    "id": "Klub raksasa tetap di atas, pencarian di pasar transfer, peringkat pelatih, buka lebih cepat"
   }
 }
