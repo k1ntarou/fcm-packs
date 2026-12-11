@@ -5,10 +5,10 @@
    "enabled": true,
    "version": "2026-12-11.2",
    "url": "names/names.json",
-   "size": 5591546,
+   "size": 5614817,
    "clubs": 1996,
    "players": 53292,
-   "coaches": 1859
+   "coaches": 1905
   },
   "names_retro": {
    "enabled": true,
