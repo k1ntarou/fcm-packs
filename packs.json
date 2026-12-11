@@ -3,12 +3,12 @@
  "packs": {
   "names": {
    "enabled": true,
-   "version": "2026-12-11.2",
+   "version": "2026-12-11.3",
    "url": "names/names.json",
-   "size": 5614817,
-   "clubs": 1996,
-   "players": 53292,
-   "coaches": 1905
+   "size": 5709412,
+   "clubs": 2083,
+   "players": 54466,
+   "coaches": 1949
   },
   "names_retro": {
    "enabled": true,
