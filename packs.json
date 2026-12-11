@@ -3,27 +3,27 @@
  "packs": {
   "names": {
    "enabled": true,
-   "version": "2026-12-11.1",
+   "version": "2026-12-11.4",
    "url": "names/names.json",
-   "size": 5593970,
-   "clubs": 1996,
-   "players": 53366,
-   "coaches": 1859
+   "size": 5711064,
+   "clubs": 2083,
+   "players": 54490,
+   "coaches": 1949
   },
   "names_retro": {
    "enabled": true,
-   "version": "2026-12-09.1",
+   "version": "2026-12-11.2",
    "url": "names/retro.zip",
-   "size": 11142987,
+   "size": 12548836,
    "seasons": 28,
    "first": 1998,
    "last": 2025
   },
   "emblems": {
    "enabled": true,
-   "version": "2026-12-01.1",
-   "count": 2343,
-   "size": 116018481,
+   "version": "2026-12-11.1",
+   "count": 2434,
+   "size": 120701916,
    "parts": [
     {
      "url": "emblems/00.zip",
@@ -369,6 +369,11 @@
      "url": "emblems/idn2.zip",
      "size": 723111,
      "count": 11
+    },
+    {
+     "url": "emblems/add1211.zip",
+     "size": 4683435,
+     "count": 90
     }
    ]
   },
