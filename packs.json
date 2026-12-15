@@ -5,11 +5,11 @@
    "enabled": true,
    "version": "2026-12-15.1",
    "url": "names/names.json",
-   "size": 5918302,
+   "size": 5918620,
    "clubs": 2083,
    "players": 54490,
    "coaches": 1949,
-   "loans": 3335
+   "loans": 3318
   },
   "names_retro": {
    "enabled": true,
