@@ -21,9 +21,9 @@
   },
   "emblems": {
    "enabled": true,
-   "version": "2026-12-15.1",
+   "version": "2026-12-15.2",
    "count": 2434,
-   "size": 123165852,
+   "size": 123166252,
    "parts": [
     {
      "url": "emblems/00.zip",
@@ -662,7 +662,7 @@
     },
     {
      "url": "emblems/fix1215.zip",
-     "size": 28464,
+     "size": 28864,
      "count": 1
     }
    ]
