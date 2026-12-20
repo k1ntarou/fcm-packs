@@ -1,18 +1,18 @@
 {
   "format": 1,
-  "latest": "5.79.0",
+  "latest": "5.95.2",
   "min_version": "",
   "notes": {
-    "ru": "Гранды не скатываются вниз, поиск на трансферном рынке, рейтинг тренеров, быстрый запуск",
-    "uk": "Гранди не скочуються вниз, пошук на трансферному ринку, рейтинг тренерів, швидкий запуск",
-    "en": "Giants stay on top, transfer market search, manager ranking, faster launch",
-    "es": "Los grandes ya no se hunden, buscador de fichajes, ranking de entrenadores, inicio más rápido",
-    "pt": "Os grandes não afundam, busca no mercado, ranking de treinadores, abertura mais rápida",
-    "de": "Spitzenklubs bleiben oben, Transfermarkt-Suche, Trainer-Rangliste, schnellerer Start",
-    "fr": "Les grands restent en haut, recherche au mercato, classement des entraîneurs, lancement plus rapide",
-    "it": "Le big restano in alto, ricerca nel mercato, classifica allenatori, avvio più rapido",
-    "tr": "Devler zirvede kalıyor, transfer pazarında arama, teknik direktör sıralaması, daha hızlı açılış",
-    "pl": "Giganci zostają na górze, wyszukiwarka transferów, ranking trenerów, szybszy start",
-    "id": "Klub raksasa tetap di atas, pencarian di pasar transfer, peringkat pelatih, buka lebih cepat"
+    "ru": "Акции своего клуба, Первая лига Казахстана, матч как по ТВ в «Моментах», новое начало карьеры",
+    "uk": "Акції свого клубу, Перша ліга Казахстану, матч як по ТБ у «Моментах», новий початок кар'єри",
+    "en": "Own your club's shares, Kazakhstan First League, TV-style highlights, new career start",
+    "es": "Acciones de tu club, Primera Liga de Kazajistán, jugadas como en la TV, nuevo inicio de carrera",
+    "pt": "Ações do seu clube, Primeira Liga do Cazaquistão, lances como na TV, novo início de carreira",
+    "de": "Aktien deines Klubs, Erste Liga Kasachstans, Highlights wie im TV, neuer Karrierestart",
+    "fr": "Actions de votre club, Première Ligue kazakhe, temps forts comme à la TV, nouveau début de carrière",
+    "it": "Azioni del tuo club, Prima Lega kazaka, momenti salienti come in TV, nuovo inizio carriera",
+    "tr": "Kulübünün hisseleri, Kazakistan Birinci Ligi, TV gibi anlar, yeni kariyer başlangıcı",
+    "pl": "Akcje własnego klubu, I liga kazachska, akcje meczu jak w TV, nowy start kariery",
+    "id": "Saham klub sendiri, Liga Satu Kazakhstan, momen seperti di TV, awal karier baru"
   }
 }
