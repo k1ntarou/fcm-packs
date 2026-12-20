@@ -3,11 +3,11 @@
  "packs": {
   "names": {
    "enabled": true,
-   "version": "2026-12-15.1",
+   "version": "2026-12-20.1",
    "url": "names/names.json",
-   "size": 5918620,
-   "clubs": 2083,
-   "players": 54490,
+   "size": 5937272,
+   "clubs": 2090,
+   "players": 54662,
    "coaches": 1949,
    "loans": 3318
   },
@@ -22,9 +22,9 @@
   },
   "emblems": {
    "enabled": true,
-   "version": "2026-12-15.2",
-   "count": 2434,
-   "size": 123166252,
+   "version": "2026-12-20.1",
+   "count": 2439,
+   "size": 123402367,
    "parts": [
     {
      "url": "emblems/00.zip",
@@ -665,6 +665,11 @@
      "url": "emblems/fix1215.zip",
      "size": 28864,
      "count": 1
+    },
+    {
+     "url": "emblems/kaz1220.zip",
+     "size": 236115,
+     "count": 5
     }
    ]
   },
