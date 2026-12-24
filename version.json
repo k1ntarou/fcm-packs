@@ -1,18 +1,18 @@
 {
   "format": 1,
-  "latest": "5.95.2",
+  "latest": "5.109.0",
   "min_version": "",
   "notes": {
-    "ru": "Акции своего клуба, Первая лига Казахстана, матч как по ТВ в «Моментах», новое начало карьеры",
-    "uk": "Акції свого клубу, Перша ліга Казахстану, матч як по ТБ у «Моментах», новий початок кар'єри",
-    "en": "Own your club's shares, Kazakhstan First League, TV-style highlights, new career start",
-    "es": "Acciones de tu club, Primera Liga de Kazajistán, jugadas como en la TV, nuevo inicio de carrera",
-    "pt": "Ações do seu clube, Primeira Liga do Cazaquistão, lances como na TV, novo início de carreira",
-    "de": "Aktien deines Klubs, Erste Liga Kasachstans, Highlights wie im TV, neuer Karrierestart",
-    "fr": "Actions de votre club, Première Ligue kazakhe, temps forts comme à la TV, nouveau début de carrière",
-    "it": "Azioni del tuo club, Prima Lega kazaka, momenti salienti come in TV, nuovo inizio carriera",
-    "tr": "Kulübünün hisseleri, Kazakistan Birinci Ligi, TV gibi anlar, yeni kariyer başlangıcı",
-    "pl": "Akcje własnego klubu, I liga kazachska, akcje meczu jak w TV, nowy start kariery",
-    "id": "Saham klub sendiri, Liga Satu Kazakhstan, momen seperti di TV, awal karier baru"
+    "ru": "Новые 3D-футболисты и стадион, живее матчи, глубокая тактика и планы на матч, контракт с торгом",
+    "uk": "Нові 3D-футболісти та стадіон, живіші матчі, глибока тактика й плани на матч, контракт із торгом",
+    "en": "New 3D players and stadium, livelier matches, deep tactics and match plans, contract talks",
+    "es": "Nuevos jugadores y estadio en 3D, partidos más vivos, táctica profunda y planes de partido, negociación del contrato",
+    "pt": "Novos jogadores e estádio em 3D, partidas mais vivas, tática profunda e planos de jogo, negociação do contrato",
+    "de": "Neue 3D-Spieler und neues Stadion, lebendigere Spiele, tiefe Taktik und Spielpläne, Vertragsverhandlung",
+    "fr": "Nouveaux joueurs et stade en 3D, matchs plus vivants, tactique approfondie et plans de match, négociation du contrat",
+    "it": "Nuovi giocatori e stadio in 3D, partite più vive, tattica approfondita e piani partita, trattativa sul contratto",
+    "tr": "Yeni 3D futbolcular ve stadyum, daha canlı maçlar, derin taktik ve maç planları, sözleşme pazarlığı",
+    "pl": "Nowi piłkarze i stadion w 3D, żywsze mecze, głęboka taktyka i plany na mecz, negocjacje kontraktu",
+    "id": "Pemain dan stadion 3D baru, laga lebih hidup, taktik mendalam dan rencana laga, negosiasi kontrak"
   }
 }
