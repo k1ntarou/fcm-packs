@@ -3,9 +3,9 @@
  "packs": {
   "names": {
    "enabled": true,
-   "version": "2027-01-01.5",
+   "version": "2027-01-01.6",
    "url": "names/names.json",
-   "size": 6155920,
+   "size": 6168516,
    "clubs": 2214,
    "players": 57625,
    "coaches": 2045,
