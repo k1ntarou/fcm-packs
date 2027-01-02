@@ -3,12 +3,13 @@
  "packs": {
   "names": {
    "enabled": true,
-   "version": "2027-01-02.3",
+   "version": "2027-01-02.5",
    "url": "names/names.json",
-   "size": 6323410,
+   "size": 6346593,
    "clubs": 2312,
    "players": 59343,
    "coaches": 2154,
+   "nt_coaches": 198,
    "loans": 3438
   },
   "names_retro": {
