@@ -3,12 +3,12 @@
  "packs": {
   "names": {
    "enabled": true,
-   "version": "2027-01-02.1",
+   "version": "2027-01-02.2",
    "url": "names/names.json",
-   "size": 6172538,
-   "clubs": 2214,
-   "players": 57602,
-   "coaches": 2045,
+   "size": 6317400,
+   "clubs": 2312,
+   "players": 59343,
+   "coaches": 2154,
    "loans": 3438
   },
   "names_retro": {
@@ -22,9 +22,9 @@
   },
   "emblems": {
    "enabled": true,
-   "version": "2027-01-01.3",
-   "count": 2561,
-   "size": 130404622,
+   "version": "2027-01-02.2",
+   "count": 2698,
+   "size": 138784219,
    "parts": [
     {
      "url": "emblems/00.zip",
@@ -700,6 +700,46 @@
      "url": "emblems/eng6_0101.zip",
      "size": 2539725,
      "count": 44
+    },
+    {
+     "url": "emblems/afr8_0102_1.zip",
+     "size": 1137345,
+     "count": 18
+    },
+    {
+     "url": "emblems/afr8_0102_2.zip",
+     "size": 1129140,
+     "count": 18
+    },
+    {
+     "url": "emblems/afr8_0102_3.zip",
+     "size": 1137045,
+     "count": 22
+    },
+    {
+     "url": "emblems/afr8_0102_4.zip",
+     "size": 1117984,
+     "count": 20
+    },
+    {
+     "url": "emblems/afr8_0102_5.zip",
+     "size": 1066004,
+     "count": 13
+    },
+    {
+     "url": "emblems/afr8_0102_6.zip",
+     "size": 1117907,
+     "count": 17
+    },
+    {
+     "url": "emblems/afr8_0102_7.zip",
+     "size": 1141599,
+     "count": 20
+    },
+    {
+     "url": "emblems/afr8_0102_8.zip",
+     "size": 532573,
+     "count": 9
     }
    ]
   },
